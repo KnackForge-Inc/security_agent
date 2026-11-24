@@ -6,17 +6,36 @@ on:
   workflow_dispatch:
 
 jobs:
-  publish-reports:
+  list-reports:
     runs-on: ubuntu-latest
+    outputs:
+      files: ${{ steps.list.outputs.files }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Upload Security Reports
+      - name: List report files
+        id: list
+        run: |
+          files=$(find reports -maxdepth 1 -type f \( -name '*.csv' -o -name '*.json' -o -name '*.pdf' \) -printf '%f\n' | sort | jq -R . | jq -sc .)
+          if [ "$files" = "[]" ]; then
+            echo "No report files found in reports/" >&2
+            exit 1
+          fi
+          echo "Found: $files"
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+
+  upload-report:
+    needs: list-reports
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        file: ${{ fromJson(needs.list-reports.outputs.files) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload ${{ matrix.file }}
         uses: actions/upload-artifact@v4
         with:
-          name: security-reports
-          path: |
-            reports/*.csv
-            reports/*.json
-            reports/*.pdf
+          name: ${{ matrix.file }}
+          path: reports/${{ matrix.file }}
           if-no-files-found: error
