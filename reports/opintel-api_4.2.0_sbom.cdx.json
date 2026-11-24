@@ -1,0 +1,929 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:94744425-2e2f-5c30-8c5e-48282961b0a9",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-23T18:42:07Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "group": "Synopsys",
+          "name": "Black Duck",
+          "version": "2024.10.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/orbit/opintel-api@4.2.0",
+      "name": "opintel-api",
+      "version": "4.2.0",
+      "purl": "pkg:generic/orbit/opintel-api@4.2.0"
+    },
+    "properties": [
+      {
+        "name": "orbit:product",
+        "value": "OpIntel"
+      },
+      {
+        "name": "orbit:commit",
+        "value": "9f3c2a7e5b1d4c8a6e0f2b3d4c5a6b7c8d9e0f1a"
+      },
+      {
+        "name": "orbit:buildId",
+        "value": "opintel-api-qa-20261123.4"
+      },
+      {
+        "name": "blackduck:projectName",
+        "value": "OpIntel-opintel-api"
+      },
+      {
+        "name": "blackduck:projectVersion",
+        "value": "4.2.0"
+      },
+      {
+        "name": "synthetic",
+        "value": "true"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-web@2.6.5",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-web",
+      "version": "2.6.5",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-web@2.6.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "8cd001ce1e4345dffa3777389325e038c0f90a5c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "e706c654-041c-59e6-a76c-0071eada288f"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "f5572877-e62a-5849-94ae-244a77535005"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+      "group": "org.springframework",
+      "name": "spring-webmvc",
+      "version": "5.3.17",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "8d688bb382268152b5e16c711bdb22b3086724e0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "9a4fb4f9-5ad3-5ced-a417-7f8ffedc12bd"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "97b4b962-c72a-5afc-9c45-3103a7f609e1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.17",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "5.3.17",
+      "purl": "pkg:maven/org.springframework/spring-beans@5.3.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "69b9fa7ced3062a8bdb2e2094b7c3b2177107926"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "9a5f96cb-5769-50ad-aae5-00f86257b454"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "e120b83f-497c-5e96-bb55-5d0ea79cf7e3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.17",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "5.3.17",
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "e045e179d75e5acb3cb74cae1ce50b2469a3417b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "0263c55e-6201-50df-9aef-1f1bd0e1325c"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "588b008c-59e2-552d-84b9-7e7bf1bc8b9c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.60",
+      "group": "org.apache.tomcat.embed",
+      "name": "tomcat-embed-core",
+      "version": "9.0.60",
+      "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.60",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "95c7f6f44f170b3dd4a5adcd309842c8853c6b52"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "5ae31bc6-412e-595e-9c82-71d3d0605f92"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "4f74ded4-2dd7-528a-be4e-db6e92f6c3f7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.13.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "2d51d9fcd60f73df7c880034ff63fae9a138b108"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "d3d6d079-0310-545d-aa80-fe6cd96fcf0f"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "12defc09-2336-5007-a5de-b40c338e7f5b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.2",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.13.2",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3d6d258e577a9d3d327b9cde800bb6e84e4d19ad"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "7eefbc57-768e-5ac9-b38a-7f5bfc641808"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "027e4988-8f8b-5705-a861-7a5ba49e231f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.14.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "71c3854af6b06774bcb8fdc54cedcf0eac2a22a2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "d5cf61e6-d7e9-5034-a12e-1e6e7aa6c983"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "f544c6e3-0b3a-5a66-a697-1992a5830259"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.14.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "4bad955bd81b5f83da46417b0d96173472d5a36c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "326f7714-0849-57d4-8cd7-5f471b639005"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "11b8b28a-f01e-5176-96e9-21fd0f479c85"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-text@1.9",
+      "group": "org.apache.commons",
+      "name": "commons-text",
+      "version": "1.9",
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "5b492f2f3a5568cf8cd2776f40f0f86782838878"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "5521db89-f528-5a41-a96a-b582c3780557"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "bbc2151d-35c5-540a-ba4c-aeeceedc9e1f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.12.0",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "1a18fbea88dcc77818cd06175ea273bf1ced3c7e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "cbb3a068-e9a2-5c8a-b683-142836abb1d6"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "53f2e3b0-e753-5f7c-9539-33053c69c472"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.11.0",
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.11.0",
+      "purl": "pkg:maven/commons-io/commons-io@2.11.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "43c98bef0af71658700494330e9ce8cf49ce46a9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "a153c718-df81-5acb-a5d1-24031841b2d5"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "5579d1d1-98d9-5b23-a153-ff764b28745a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-http2@4.1.94.Final",
+      "group": "io.netty",
+      "name": "netty-codec-http2",
+      "version": "4.1.94.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-http2@4.1.94.Final",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "7b594baafa8503f47a21bf92a7dcfff2e7602f2c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "f70a3d3c-b141-5713-9640-ffab3302e4b4"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "2d15c47e-7c9c-50af-899c-5cf0cc50bcb3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "group": "io.netty",
+      "name": "netty-handler",
+      "version": "4.1.94.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "c991520a13a2d3e95c4df62c171f6a7d1a399ed8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "bf9808ef-7ee5-55ec-8d4c-48ca03a00110"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "52365afb-ca29-58b6-8949-6df1b9599c89"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.30",
+      "group": "org.yaml",
+      "name": "snakeyaml",
+      "version": "1.30",
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.30",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "ed4664aeaa823404041d3eba6d30ec9543388432"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "dc3533d1-877e-5edb-941f-142bdff13ddf"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "fb3fc379-3fe3-52c2-bf6c-0ac901507350"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@31.0.1-jre",
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "31.0.1-jre",
+      "purl": "pkg:maven/com.google.guava/guava@31.0.1-jre",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "8a925597f6e0231129474e8f467549e0dc6c2093"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "ad358a7f-2ece-5b33-bf21-3d4cae499a11"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "7357cb63-27c0-54ce-878f-b2ddf9445b22"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@42.3.3",
+      "group": "org.postgresql",
+      "name": "postgresql",
+      "version": "42.3.3",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.3.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "7e4e35381e80f5f821f0ccdcd1cc02d0b562d066"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "6651fee8-8224-5865-ba55-108db2858a72"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "cf7aaa04-3181-5961-8107-6e9d8dbf7765"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.hibernate/hibernate-core@5.6.7.Final",
+      "group": "org.hibernate",
+      "name": "hibernate-core",
+      "version": "5.6.7.Final",
+      "purl": "pkg:maven/org.hibernate/hibernate-core@5.6.7.Final",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "d6f6a501da7436e712196ab218720909b90ddb5a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "274cf947-926a-54e6-9428-eb4019121613"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "4a8979fa-cded-54b0-96c4-e70b4a4108b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.36",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "3cfedafda8f1466d12643d0cafb9e9c9ca6b2506"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Transitive Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "ea302b3f-e37e-5542-a67c-7df1ae25647b"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "2729758c-ce96-5d4c-b8e0-5db1047d047e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.projectlombok/lombok@1.18.22",
+      "group": "org.projectlombok",
+      "name": "lombok",
+      "version": "1.18.22",
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.22",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "62b06cde470dd67fac7ae3d84b37e271e5e518b4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Direct Dependency"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "30ad5329-a711-5aa2-a0c8-bc87bdd218bb"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "b304c4a5-e5a6-5cfa-8988-dff985b42b3e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68",
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk15on",
+      "version": "1.68",
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "daa9f3531e1c28f95bdb12eb80868e5ecc8c8228"
+        }
+      ],
+      "properties": [
+        {
+          "name": "blackduck:matchType",
+          "value": "Files Exact"
+        },
+        {
+          "name": "blackduck:componentId",
+          "value": "f49f5fa5-9330-5fe7-b790-0de8e33ac670"
+        },
+        {
+          "name": "blackduck:componentVersionId",
+          "value": "85c15c74-a2b7-5ebb-9c0b-9446df3e54dd"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-web@2.6.5",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.60",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+        "pkg:maven/org.yaml/snakeyaml@1.30",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.36"
+      ]
+    },
+    {
+      "ref": "pkg:generic/orbit/opintel-api@4.2.0",
+      "dependsOn": [
+        "pkg:maven/org.springframework.boot/spring-boot-starter-web@2.6.5",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+        "pkg:maven/org.apache.commons/commons-text@1.9",
+        "pkg:maven/commons-io/commons-io@2.11.0",
+        "pkg:maven/io.netty/netty-codec-http2@4.1.94.Final",
+        "pkg:maven/com.google.guava/guava@31.0.1-jre",
+        "pkg:maven/org.postgresql/postgresql@42.3.3",
+        "pkg:maven/org.hibernate/hibernate-core@5.6.7.Final",
+        "pkg:maven/org.projectlombok/lombok@1.18.22",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.17"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@5.3.17",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.17"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@5.3.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.60",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-text@1.9",
+      "dependsOn": [
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-http2@4.1.94.Final",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-handler@4.1.94.Final"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler@4.1.94.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@1.30",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@31.0.1-jre",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql@42.3.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.hibernate/hibernate-core@5.6.7.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.projectlombok/lombok@1.18.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68",
+      "dependsOn": []
+    }
+  ]
+}

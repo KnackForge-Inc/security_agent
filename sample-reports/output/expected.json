@@ -1,0 +1,50 @@
+{
+  "build": {
+    "product": "OpIntel",
+    "component": "opintel-api",
+    "version": "4.2.0",
+    "commit": "9f3c2a7e5b1d4c8a6e0f2b3d4c5a6b7c8d9e0f1a",
+    "build_id": "opintel-api-qa-20261123.4"
+  },
+  "blackduck_sbom_components": 21,
+  "blackduck_security_rows": 11,
+  "prisma_packages": 32,
+  "prisma_os_packages": 29,
+  "prisma_vulnerabilities": 9,
+  "coverity_totals": {
+    "total": 14,
+    "security": 8,
+    "quality": 6,
+    "outstanding": 13,
+    "dismissed": 1,
+    "new_in_snapshot": 9,
+    "High": 5,
+    "Medium": 6,
+    "Low": 3
+  },
+  "coverity_security_cids": [
+    10421,
+    10422,
+    10388,
+    10423,
+    10301,
+    10424,
+    10425,
+    10290
+  ],
+  "cves_in_both_blackduck_and_prisma": [
+    "CVE-2021-44228",
+    "CVE-2022-22965",
+    "CVE-2023-44487"
+  ],
+  "cisa_kev_cves": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2022-22965",
+    "CVE-2023-44487",
+    "CVE-2023-4911"
+  ],
+  "unscored": [
+    "BDSA-2026-9104"
+  ]
+}
