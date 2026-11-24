@@ -1,0 +1,30 @@
+name: Publish Security Reports
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  publish-reports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload Black Duck Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: blackduck-report
+          path: reports/blackduck-report.md
+
+      - name: Upload Prisma Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: prisma-report
+          path: reports/prisma-report.md
+
+      - name: Upload Coverity Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverity-report
+          path: reports/coverity-report.md
