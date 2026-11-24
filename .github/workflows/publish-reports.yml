@@ -15,16 +15,23 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: blackduck-report
-          path: reports/blackduck-report.md
+          path: |
+            reports/*_security.csv
+            reports/*_sbom.cdx.json
+          if-no-files-found: error
 
       - name: Upload Prisma Report
         uses: actions/upload-artifact@v4
         with:
           name: prisma-report
-          path: reports/prisma-report.md
+          path: |
+            reports/*_vulnerabilities.csv
+            reports/*_image_scan.json
+          if-no-files-found: error
 
       - name: Upload Coverity Report
         uses: actions/upload-artifact@v4
         with:
           name: coverity-report
-          path: reports/coverity-report.md
+          path: reports/*_coverity_report.pdf
+          if-no-files-found: error
