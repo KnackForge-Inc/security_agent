@@ -1,4 +1,4 @@
-name: Publish_Security_Reports
+name: Publish_Security_Report
 
 on:
   push:
