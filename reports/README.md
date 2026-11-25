@@ -46,4 +46,4 @@ script to add components or scenarios. `expected.json` is regenerated each time.
 
 Ideas for more fixtures: a second component sharing a library (product-level grouping), a report from a
 different build (provenance rejection), a truncated report (totals mismatch), and a second scan where a
-finding disappears (two-scan fix verification).
+finding disappears (two-scan fix verification)..
