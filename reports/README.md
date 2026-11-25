@@ -9,6 +9,7 @@ realistically. Scores, dates and descriptions are illustrative only. BDSA IDs ar
 Column layouts are modelled on each tool's export: compare them with a real export from
 your own Black Duck, Prisma and Coverity before finalising the parsers.
 
+
 ## Files
 
 | File | Tool | Format | Contents |
@@ -47,3 +48,5 @@ script to add components or scenarios. `expected.json` is regenerated each time.
 Ideas for more fixtures: a second component sharing a library (product-level grouping), a report from a
 different build (provenance rejection), a truncated report (totals mismatch), and a second scan where a
 finding disappears (two-scan fix verification)..
+
+# added the change
