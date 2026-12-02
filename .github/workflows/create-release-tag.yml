@@ -8,30 +8,32 @@ on:
 
 jobs:
   create-tag:
-    # Only run if the upstream workflow succeeded AND was triggered by a push to main
-    # (This prevents an infinite loop if creating a tag re-triggers Publish_Security_Report)
-    if: >
-      ${{ github.event.workflow_run.conclusion == 'success' && 
-          github.event.workflow_run.event == 'push' && 
-          github.event.workflow_run.head_branch == 'main' }}
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      (github.event.workflow_run.event == 'push' ||
+       github.event.workflow_run.event == 'workflow_dispatch')
     runs-on: ubuntu-latest
     permissions:
-      contents: write # Required permission to push a new tag to the repository
-
+      contents: write
+      actions: write
     steps:
-      - name: Checkout code at the exact commit that passed
+      - name: Checkout the commit that passed
         uses: actions/checkout@v4
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
 
-      - name: Generate and push tag
+      - name: Create and push the tag
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          # Generates a unique tag starting with "Rel-" (e.g., Rel-20261202-124200)
-          TAG_NAME="Rel-$(date +'%Y%m%d-%H%M%S')"
-          
+          TAG_NAME="Rel-$(date -u +'%Y%m%d-%H%M%S')"
+
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@://github.com"
-          
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git tag "$TAG_NAME"
           git push origin "$TAG_NAME"
           echo "Created and pushed tag: $TAG_NAME"
+
+          gh workflow run Publish_Security_Report --ref "$TAG_NAME"
