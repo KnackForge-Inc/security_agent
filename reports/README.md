@@ -53,4 +53,4 @@ finding disappears (two-scan fix verification)..
 # once get the webhook request from github you will get workflow_run_id
 # using the github workflow run id --> (we need to take respective run_id details ex: branch / tag name, workflow name, artifacts reports)
 # we have to check and ensure the all artifacts reports are downloaded or saved.
-# if any of the report not save in system, we have to retry or trigger the source to fetch the reports 
+# if any of the report not save in system, we have to retry or trigger the source to fetch the reports ..
