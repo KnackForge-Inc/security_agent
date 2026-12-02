@@ -2,7 +2,11 @@ name: Publish_Security_Report
 
 on:
   push:
-    branches: [ main ]
+    branches:
+      - main
+    tags:
+      - 'Rel*'
+      - 'Release*'
   workflow_dispatch:
 
 jobs:
@@ -12,7 +16,6 @@ jobs:
       files: ${{ steps.list.outputs.files }}
     steps:
       - uses: actions/checkout@v4
-
       - name: List report files
         id: list
         run: |
@@ -32,7 +35,6 @@ jobs:
         file: ${{ fromJson(needs.list-reports.outputs.files) }}
     steps:
       - uses: actions/checkout@v4
-
       - name: Upload ${{ matrix.file }}
         uses: actions/upload-artifact@v4
         with:

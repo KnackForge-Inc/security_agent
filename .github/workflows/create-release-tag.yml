@@ -1,0 +1,37 @@
+name: Auto_Create_Release_Tag
+
+on:
+  workflow_run:
+    workflows: ["Publish_Security_Report"]
+    types:
+      - completed
+
+jobs:
+  create-tag:
+    # Only run if the upstream workflow succeeded AND was triggered by a push to main
+    # (This prevents an infinite loop if creating a tag re-triggers Publish_Security_Report)
+    if: >
+      ${{ github.event.workflow_run.conclusion == 'success' && 
+          github.event.workflow_run.event == 'push' && 
+          github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Required permission to push a new tag to the repository
+
+    steps:
+      - name: Checkout code at the exact commit that passed
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+
+      - name: Generate and push tag
+        run: |
+          # Generates a unique tag starting with "rel-" (e.g., rel-20261202-124200)
+          TAG_NAME="rel-$(date +'%Y%m%d-%H%M%S')"
+          
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          
+          git tag "$TAG_NAME"
+          git push origin "$TAG_NAME"
+          echo "Created and pushed tag: $TAG_NAME"
