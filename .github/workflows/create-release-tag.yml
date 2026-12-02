@@ -1,4 +1,4 @@
-name: Auto_Create_Release_Tag
+name: QA_Release_Tag
 
 on:
   workflow_run:
