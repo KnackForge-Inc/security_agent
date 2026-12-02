@@ -26,8 +26,8 @@ jobs:
 
       - name: Generate and push tag
         run: |
-          # Generates a unique tag starting with "rel-" (e.g., rel-20261202-124200)
-          TAG_NAME="rel-$(date +'%Y%m%d-%H%M%S')"
+          # Generates a unique tag starting with "Rel-" (e.g., Rel-20261202-124200)
+          TAG_NAME="Rel-$(date +'%Y%m%d-%H%M%S')"
           
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@://github.com"
