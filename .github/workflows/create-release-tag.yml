@@ -1,4 +1,4 @@
-name: QA_Release_Tag
+name: QA_PROMOTION
 
 on:
   workflow_run:
