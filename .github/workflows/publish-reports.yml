@@ -1,4 +1,4 @@
-name: Publish_Security_Report
+name: QA_PROMOTION
 
 on:
   push:

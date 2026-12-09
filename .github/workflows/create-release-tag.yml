@@ -1,8 +1,8 @@
-name: QA_PROMOTION
+name: QA_Release_Tag
 
 on:
   workflow_run:
-    workflows: ["Publish_Security_Report"]
+    workflows: ["QA_PROMOTION"]
     types:
       - completed
 
