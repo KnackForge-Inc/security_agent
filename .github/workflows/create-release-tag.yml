@@ -36,4 +36,4 @@ jobs:
           git push origin "$TAG_NAME"
           echo "Created and pushed tag: $TAG_NAME"
 
-          gh workflow run Publish_Security_Report --ref "$TAG_NAME"
+          gh workflow run QA_PROMOTION --ref "$TAG_NAME"
