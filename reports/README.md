@@ -2,7 +2,7 @@
 
 Test fixtures for the Scan, Inventory, Match and Triage agents. One promoted build,
 `opintel-api` 4.2.0 (product OpIntel, commit `9f3c2a7e…`, build `opintel-api-qa-20261123.4`),
-appears in every report so cross-tool logic can be tested.
+appears in every report so cross-tool logic can be tested..
 
 **Synthetic data.** CVE IDs are real, well-known CVEs, so CISA KEV and NVD lookups behave
 realistically. Scores, dates and descriptions are illustrative only. BDSA IDs are made up.
