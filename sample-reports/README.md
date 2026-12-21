@@ -1,4 +1,4 @@
-# Sample scan reports (synthetic)
+# Sample scan reports (synthetic).
 
 Test fixtures for the Scan, Inventory, Match and Triage agents. One promoted build,
 `opintel-api` 4.2.0 (product OpIntel, commit `9f3c2a7e…`, build `opintel-api-qa-20261123.4`),
