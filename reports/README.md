@@ -55,5 +55,5 @@ finding disappears (two-scan fix verification)..
 # we have to check and ensure the all artifacts reports are downloaded or saved.
 # if any of the report not save in system, we have to retry or trigger the source to fetch the reports.
 
-16/12/2026 - test -3 (to check watch agent flow resume functionality)
+22/12/2026 - test -1 (to check scan agent will able to detect new tool report)
 
