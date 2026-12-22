@@ -1,0 +1,10 @@
+[project]
+name = "security-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.159.1",
+    "markitdown[all]>=0.1.5",
+]

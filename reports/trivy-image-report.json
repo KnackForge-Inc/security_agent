@@ -1,0 +1,39 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-21T10:00:00Z",
+  "ArtifactName": "sample-registry.example.com/sample-service:1.0.0",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {"Family": "debian", "Name": "12.5"},
+    "ImageID": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "results": [
+    {
+      "Target": "sample-registry.example.com/sample-service:1.0.0 (debian 12.5)",
+      "Class": "os-pkgs",
+      "Type": "debian",
+      "vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-6387",
+          "PkgName": "openssh-client",
+          "InstalledVersion": "1:9.2p1-2",
+          "FixedVersion": "1:9.2p1-2+deb12u3",
+          "Severity": "HIGH",
+          "Title": "openssh: regreSSHion race condition in sshd",
+          "CweIDs": ["CWE-364"],
+          "CVSS": {"nvd": {"V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "V3Score": 8.1}}
+        },
+        {
+          "VulnerabilityID": "CVE-2023-4911",
+          "PkgName": "libc6",
+          "InstalledVersion": "2.36-9",
+          "FixedVersion": "2.36-9+deb12u3",
+          "Severity": "HIGH",
+          "Title": "glibc: buffer overflow in ld.so (Looney Tunables)",
+          "CweIDs": ["CWE-122"],
+          "CVSS": {"nvd": {"V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "V3Score": 7.8}}
+        }
+      ]
+    }
+  ]
+}
