@@ -7,7 +7,7 @@ appears in every report so cross-tool logic can be tested.
 **Synthetic data.** CVE IDs are real, well-known CVEs, so CISA KEV and NVD lookups behave
 realistically. Scores, dates and descriptions are illustrative only. BDSA IDs are made up.
 Column layouts are modelled on each tool's export: compare them with a real export from
-your own Black Duck, Prisma and Coverity before finalising the parsers.
+your own Black Duck, Prisma and Coverity before finalising the parsers...
 
 
 ## Files
